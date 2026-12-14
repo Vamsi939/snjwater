@@ -1,0 +1,4 @@
+[functions.snj-enquiry]
+verify_jwt = false
+# The function validates the app API key, checks approved origins, validates the payload,
+# and applies a database-backed rate limit before saving or uploading anything.

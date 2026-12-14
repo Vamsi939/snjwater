@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://snj-pure-hydration.scalyalder2.chatgpt.site/sitemap.xml
